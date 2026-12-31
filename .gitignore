@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.streamlit/secrets.toml
+# your own resume stays on your machine, out of the repo
+resumes/*.pdf
+resumes/*.docx
+# files the program writes
+results.csv
+out/
