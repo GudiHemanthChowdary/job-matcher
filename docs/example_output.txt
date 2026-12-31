@@ -1,0 +1,77 @@
+Resume: ANANYA RAO
+Skills found: Git, GitHub, MS Excel, Machine Learning, NumPy, Pandas, Python, SQL, Streamlit, scikit-learn
+Years of experience: 0 (fresher)
+
+13 listings scored. Weights: 50% skills, 50% text.
+
+ 1.  65.2 [#############.......]  AI / Machine Learning Fresher
+      Nexvia Technologies | Work from home | ₹ 3.5-4.5 LPA
+
+      score 65.2/100 = 50.0 from skills + 15.2 from wording
+      skills: 4 of 4 (Python, Machine Learning, Pandas, NumPy)
+      missing: nothing
+      wording: cosine 0.046 (closest listing here: 0.080)
+      experience: asks 0.0 years, resume has 0.0 - fine
+      why: You have all 4 skills it asks for. On wording alone it is number 5 of 13. The skills half is doing more of the work here.
+      apply by 23 May 2027  https://internshala.com/job/detail/fresher-remote-ai-machine-learning-job-at-nexvia-technologies1795631466
+
+ 2.  60.1 [############........]  Machine Learning Intern (part-time)
+      CareerNest | Work from home | ₹ 10,000-25,000/month
+
+      score 60.1/100 = 33.3 from skills + 26.8 from wording
+      skills: 2 of 3 (Python, Machine Learning)
+      missing: Data Science
+      wording: cosine 0.080 (closest listing here: 0.080)
+      experience: asks 0.0 years, resume has 0.0 - fine
+      why: You have 2 of 3 skills it asks for; the gap is Data Science. Your resume's wording overlaps this ad more than any other listing here. The skills half is doing more of the work here.
+      apply by 25 Jan 2027  https://internshala.com/internship/detail/work-from-home-part-time-machine-learning-internship-at-careernest1798260252
+
+ 3.  49.9 [##########..........]  Python Developer (Fresher)
+      Rickshesh Manchanda | Chennai | ₹ 5-5.5 LPA
+
+      score 49.9/100 = 33.3 from skills + 16.5 from wording
+      skills: 2 of 3 (Python, SQL)
+      missing: MySQL
+      wording: cosine 0.050 (closest listing here: 0.080)
+      experience: asks 0.0 years, resume has 0.0 - fine
+      why: You have 2 of 3 skills it asks for; the gap is MySQL. On wording alone it is number 3 of 13. The skills half is doing more of the work here.
+      no apply-by date listed  https://internshala.com/job/detail/fresher-python-developer-job-in-chennai-at-rickshesh-manchanda1798477287
+
+ 4.  45.2 [#########...........]  Python Development Intern
+      ANIVALE Private Limited | Work from home | ₹ 7,000-8,000/month
+
+      score 45.2/100 = 33.3 from skills + 11.9 from wording
+      skills: 2 of 2 (Python, Machine Learning)
+      missing: nothing
+      wording: cosine 0.036 (closest listing here: 0.080)
+      experience: asks 0.0 years, resume has 0.0 - fine
+      why: You have both skills it asks for. On wording alone it is number 9 of 13. The skills half is doing more of the work here.
+      apply by 27 Jan 2027  https://internshala.com/internship/detail/work-from-home-python-development-internship-at-anivale-private-limited1798454242
+
+ 5.  37.2 [#######.............]  Data Analytics Intern
+      Codeatrix | Work from home | ₹ 20,000-27,000/month
+
+      score 37.2/100 = 20.0 from skills + 17.2 from wording
+      skills: 2 of 5 (SQL, MS Excel)
+      missing: Data Analytics, Power BI, Tableau
+      wording: cosine 0.052 (closest listing here: 0.080)
+      experience: asks 0.0 years, resume has 0.0 - fine
+      why: You have 2 of 5 skills it asks for; the gap is Data Analytics, Power BI, Tableau. On wording alone it is number 2 of 13. The skills half is doing more of the work here.
+      apply by 26 Jan 2027  https://internshala.com/internship/detail/work-from-home-data-analytics-internship-at-codeatrix1798346781
+
+ 6.  26.8 [#####...............]  Python Development Intern
+      EvoNexis | Work from home | ₹ 12,000-24,000/month
+ 7.  26.2 [#####...............]  Machine Learning Intern
+      Unessa Foundation | Work from home | ₹ 4,000-8,000/month
+ 8.  25.7 [#####...............]  Python Development Intern
+      Diffzene | Work from home | ₹ 9,000-19,000/month
+ 9.  25.3 [#####...............]  Machine Learning Intern
+      Diffzene | Work from home | ₹ 12,000-25,000/month
+10.  25.0 [#####...............]  Artificial Intelligence (AI) Intern
+      Nextera Global Private Limited | Mumbai | ₹ 6,000-7,000/month
+11.  24.4 [#####...............]  Machine Learning Intern
+      EvoNexis | Work from home | ₹ 17,000-29,000/month
+12.  22.1 [####................]  Python Developer (Fresher, part-time)
+      Thaiyari Global Private Limited | Work from home | ₹ 2.1-4.6 LPA
+13.  21.3 [####................]  Backend Engineer - Python & AI/ML
+      Antino | Bangalore | ₹ 6-8 LPA
